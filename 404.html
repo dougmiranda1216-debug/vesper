@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vesper</title>
+  <script>
+    // Single-route app: send unknown paths back to /vesper/
+    location.replace("/vesper/" + location.search + location.hash);
+  </script>
+  <meta http-equiv="refresh" content="0; url=/vesper/">
+</head>
+<body>
+  <p><a href="/vesper/">Open Vesper</a></p>
+</body>
+</html>
